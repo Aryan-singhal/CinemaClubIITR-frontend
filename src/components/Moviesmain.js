@@ -6,7 +6,7 @@ function Moviesmain() {
   let movies = [
     {
       rating:"5.3",
-      imgurl:"https://files.prokerala.com/movies/pics/1024/hindi-movie-chhapaak-releasing-poster-110760.jpg",
+      imgurl:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ1_WgI6MLevCOfEPUZEIc1smMP22gsqtPRwySGOkIYg&s=10",
       title:"Chappaak",
       description:"Chhapaak is a Hindi-language drama film released in 2020, directed by Meghna Gulzar andproduced by Deepika Padukone, who also stars in the lead role. The movie is based on the real-life story ofacid attack survivor Laxmi Agarwal."
     },
