@@ -16,7 +16,7 @@ const Footer = () => {
               <h4>Join Our WhatsApp Community</h4>
               <p>Never miss an update. Get screening alerts & event news directly on WhatsApp.</p>
               <a
-                href="https://chat.whatsapp.com/DhJtzgu5YD8BZHyx7jBBKP?mode=ac_c"
+                href="https://chat.whatsapp.com/JxK1WqqSUTnLFDsye2Qtcp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="whatsapp-button"
@@ -49,8 +49,8 @@ const Footer = () => {
               <div className="footer-col contact">
                 <h4 className="footer-heading">CONTACT US</h4>
                 <p>cinemaclub@iitr.ac.in</p>
-                <p>+91 82218 28585</p>
-                <p>+91 63756 43068</p>
+                <p>+91 78198 13502</p>
+                <p>+91 91091 31103</p>
                 <div className="footer-socials">
                   <a href="https://www.facebook.com/CinemaClubIITR/" target="_blank" rel="noopener noreferrer">
                     <img src="/facebook.png" alt="Facebook" className="social-icon" />
