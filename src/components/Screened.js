@@ -54,6 +54,30 @@ function Screened() {
     {
       imgurl: "images/bhediya.jpg",
       title: "Bhediya"
+    },
+    {
+      imgurl: "https://m.media-amazon.com/images/M/MV5BMzI1ZjAzZWUtNmZkYi00NGY5LTgxYzUtYjZlN2FmY2VjMjc1XkEyXkFqcGc@._V1_.jpg",
+      title: "Jailer 2"
+    },
+    {
+      imgurl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq3cjpBkxsK-orjZCq-GVxJEuY8sqFfEBxhR-jBELWdA&s=10",
+      title: "Drishyam The Conclusion"
+    },
+    {
+      imgurl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGo_FqdIh5E9LK8ZD0qRk1Fl5Gjns-AWedSZmoiTuLNA&s=10",
+      title: "Hanuman Ansh"
+    },
+    {
+      imgurl :"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQahMzoZve1TBRZfeWsZCLkoOJJRtmaJ-lIS7MB6nUaA&s=10",
+      title: "Dhamaal 4"
+    },
+    {
+      imgurl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKtKtbISZ5jZtGZcru3oh-Zuhxkc6wnZ8LmkLKVVZ1YQ&s=10",
+      title: "Main Vaapas Aaunga"
+    },
+    {
+      imgurl : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIoOmVYhhCa-Aua5BxWL86N7fBd4Z6_XGO75SL5z4saA&s=10",
+      title : "Dhurandhar"
     }
   ];
 
